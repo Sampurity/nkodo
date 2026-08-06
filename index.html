@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nkodo — Ahenema, Winneba</title>
+  <meta name="description" content="Nkodo Ahenema sandals — hand-laced in Winneba, Ghana. Akan heritage, premium leather, brass-gold hardware.">
+  <meta name="theme-color" content="#2b1810">
+
+  <link rel="manifest" href="manifest.json">
+  <link rel="icon" href="images/favicon.png" type="image/png">
+  <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,500;0,9..144,600;1,9..144,400;1,9..144,500&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="page-accent accent-1" aria-hidden="true"></div>
+  <div class="page-accent accent-2" aria-hidden="true"></div>
+
+  <!-- Connection / offline-readiness banner -->
+  <div class="status-banner" id="statusBanner" role="status" aria-live="polite" hidden>
+    <span class="status-dot" aria-hidden="true"></span>
+    <span class="status-text" id="statusText"></span>
+    <button class="status-close" id="statusClose" aria-label="Dismiss">&times;</button>
+  </div>
+
+  <header class="site-header">
+    <div class="wrap header-grid">
+      <div class="logo">
+      <img src="images/logo___nkodo.png" alt="Nkodo" class="logo-mark">
+      </div>
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="#home"><strong>Home</strong></a>
+        <a href="#about"><strong>About</strong></a>
+        <a href="#showcase"><strong>Ahenema Gallery</strong></a>
+        <a href="#contact"><strong>Contact</strong></a>
+      </nav>
+      <div class="header-tools">
+        <button class="theme-toggle" id="themeToggle" type="button" title="Toggle dark / light mode" aria-pressed="false"><svg class="theme-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M21 12.79A9 9 0 1111.21 3 7 7 0 0021 12.79z" fill="currentColor"/></svg></button>
+        <button class="offline-toggle" id="offlineToggle" type="button" title="Save this site for offline reading">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 3v12m0 0l-4-4m4 4l4-4M5 19h14" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <span id="offlineToggleLabel">Save offline</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <span class="eyebrow">Handlaced in Winneba, Ghana</span>
+          <h1>Tradition reimagined<br><em>for modern movement.</em></h1>
+          <p>Discover Nkodo's Ahenema sandal, a crafted silhouette with Akan heritage, premium leather, and versatile everyday presence.</p>
+
+          <div class="hero-meta">
+            <div>
+              <strong>4 days</strong>
+              <span>hand-finishing per pair</span>
+            </div>
+            <div>
+              <strong>100%</strong>
+              <span>locally sourced leather</span>
+            </div>
+          </div>
+
+          <div class="hero-actions">
+            <a href="#contact" class="btn-primary">Book a consultation</a>
+            <a href="#about" class="btn-secondary">Learn more</a>
+          </div>
+        </div>
+
+        <div class="hero-art-wrap">
+          <div class="hero-art-glow" aria-hidden="true"></div>
+          <div class="hero-art">
+            <div class="hero-slider" aria-roledescription="carousel">
+              <div class="slides">
+                <div class="slide"><img src="images/Hero image.jpg" alt="Nkodo Ahenema sandal, hero portrait showing gold chain-mesh and medallion hardware" loading="eager" class="lightboxable"></div>
+                <div class="slide"><img src="images/Front view.jpg" alt="Front view of Nkodo Ahenema sandal" loading="eager" class="lightboxable"></div>
+                <div class="slide"><img src="images/Top view.jpg" alt="Top/overhead view of Nkodo Ahenema sandal" loading="eager" class="lightboxable"></div>
+              </div>
+              <div class="slider-controls" aria-hidden="false">
+                <button class="slider-btn prev" aria-label="Previous slide">‹</button>
+                <button class="slider-btn next" aria-label="Next slide">›</button>
+              </div>
+            </div>
+          </div>
+          <span class="hero-badge"><span class="dot" aria-hidden="true"></span>Hand-laced &middot; Winneba</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="about-section" id="about">
+      <div class="wrap about-grid">
+        <div class="about-copy">
+          <span class="eyebrow">Design language</span>
+          <h2>Contemporary comfort with ceremonial roots.</h2>
+          <p>Nkodo is a design story grounded in Akan tradition and built for modern footwear. The name itself nods to <em>nkɔnsɔnkɔnsɔn</em> (links of a chain) the same motif hand worked into every strap. The Ahenema is crafted for both statement and everyday ease.</p>
+          <div class="brand-foundation">
+            <h3>Brand Foundation</h3>
+            <p><strong>Mission Statement:</strong> At Nkodo, our mission is to craft premium men’s footwear that seamlessly unites exceptional comfort, artisanal quality, and bold design, empowering every man to walk with purpose and prestige.</p>
+            <p>Tagline &amp; Explanation:<strong><i> “Rise with every step” </i></strong> This tagline represents progress, ambition, and continuous elevation. It signifies that movement isn't just physical, it is a conscious journey toward higher goals and self refinement.</p>
+
+            <h4>Brand Values</h4>
+            <ul class="brand-values">
+              <li><strong>Craftsmanship:</strong> Uncompromising devotion to precise sizing (EU 40), durable materials, and complete care solutions.</li><br>
+              <li><strong>Elevation:</strong> Inspiring physical movement and personal growth with every step.</li><br>
+              <li><strong>Prestige:</strong> Presenting an undeniable sense of authority, refinement, and modern royalty.</li><br>
+              <li><strong>Authenticity:</strong> Staying grounded in original design, heritage, and functional elegance.</li><br>
+            </ul>
+          </div>
+        </div>
+
+        <div class="info-panel">
+          <article class="info-card">
+            <h3>Material Story</h3>
+            <p>Vegetable tanned leather, supportive soles, and refined edges create a sandal that feels premium and wearable.</p>
+          </article>
+          <article class="info-card">
+            <h3>Craft process</h3>
+            <p>Each pair is assembled in Winneba through hand lacing, careful finishing, and thoughtful quality checks.</p>
+          </article>
+          <article class="info-card">
+            <h3>Wear cases</h3>
+            <p>Designed for gallery openings, studio days, and relaxed formal occasions where comfort meets clarity.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="product-showcase" id="showcase">
+      <div class="wrap showcase-intro">
+        <span class="eyebrow">Ahenema profile</span>
+        <h2>One silhouette, three perspectives.</h2>
+        <p>Explore the Ahenema through front, top, and detail views that highlight finish, form, and thoughtful execution.</p>
+      </div>
+
+      <div class="wrap angle-grid">
+        <article class="angle-card">
+          <div class="angle-preview">
+            <img src="images/Front view.jpg" alt="Front-angled view of a single Ahenema sandal on a wooden workbench" loading="lazy" class="lightboxable">
+          </div>
+          <div class="angle-meta">
+            <h3>Front view</h3>
+            <span>Profile</span>
+          </div>
+        </article>
+
+        <article class="angle-card">
+          <div class="angle-preview">
+            <img src="images/Top view.jpg" alt="Overhead view of a pair of Ahenema sandals showing gold medallion and chain-mesh hardware" loading="lazy" class="lightboxable">
+          </div>
+          <div class="angle-meta">
+            <h3>Top view</h3>
+            <span>Pair</span>
+          </div>
+        </article>
+
+        <article class="angle-card">
+          <div class="angle-preview">
+            <img src="images/Side view.jpg" alt="Close-up side view of an Ahenema sandal, highlighting the gold chain-mesh and medallion detailing" loading="lazy" class="lightboxable">
+          </div>
+          <div class="angle-meta">
+            <h3>Close-up</h3>
+            <span>Detail</span>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <section class="group-members" id="group-members">
+    <div class="wrap">
+      <h3><em>Board Members</em></h3>
+      <ul>
+        <li><span class="member-name"><span>AGAMETI</span> <span>CHRISTIAN</span></span> <span class="member-id">5250320227</span></li>
+        <li><span class="member-name"><span>BOATENG</span> <span>PRECIOUS</span></span> <span class="member-id">5250320086</span></li>
+        <li><span class="member-name"><span>VICTORIA</span> <span>GEORGINA</span> <span>KANKOE</span></span> <span class="member-id">5250320231</span></li>
+        <li><span class="member-name"><span>BORTSIE</span> <span>ANDREW</span> <span>BAAH</span></span> <span class="member-id">5250320225</span></li>
+        <li><span class="member-name"><span>AMANKWAAH</span> <span>BISMARK</span> <span>OWUSU</span></span> <span class="member-id">5250320228</span></li>
+        <li><span class="member-name"><span>AMIHERE</span> <span>AMADO</span></span> <span class="member-id">5250320230</span></li>
+        <li><span class="member-name"><span>ACQUAH</span> <span>EDWARD</span></span> <span class="member-id">5250320235</span></li>
+        <li><span class="member-name"><span>BAINN</span> <span>ISRAFEL</span> <span>LORD</span></span> <span class="member-id">5250320240</span></li>
+        <li><span class="member-name"><span>PAINTSIL</span> <span>SILAS</span></span> <span class="member-id">5250320239</span></li>
+        <li><span class="member-name"><span>AWLADZA</span> <span>SAMUEL</span> <span>ELIKEM</span></span> <span class="member-id">5250320237</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Lightbox used to show isolated full-size images -->
+  <div id="lightbox" class="lightbox" hidden aria-hidden="true">
+    <button class="lightbox-close" aria-label="Close image">&times;</button>
+    <img class="lightbox-img" alt="" src="">
+  </div>
+
+  <footer id="contact" class="site-footer">
+    <div class="wrap foot-glass">
+      <div class="foot-brand">
+        <img src="images/logo___nkodo.png" alt="Nkodo" class="logo-mark logo-mark-foot">
+        <p>Nkodo — Winneba, Central Region, Ghana</p>
+      </div>
+      <div class="contact-stack">
+        <div class="contact-item">
+          <a href="mailto:nnkodo20@gmail.com" class="contact-icon-link" data-contact="email" aria-label="Send email to Nkodo">
+            <span class="contact-icon" aria-hidden="true">
+              <img src="images/gmail.png" alt="Email" width="20" height="20">
+            </span>
+          </a>
+          <a href="mailto:nnkodo20@gmail.com" class="contact-text-link contact-link" data-contact="email">
+            <span class="contact-text">nnkodo20@gmail.com</span>
+          </a>
+        </div>
+
+        <div class="phone-group">
+          <div class="contact-item primary-phone">
+            <a href="tel:+233597268969" class="contact-icon-link" data-contact="phone1" aria-label="Call Nkodo (+233597268969)">
+              <span class="contact-icon" aria-hidden="true">
+                <img src="images/mobile.png" alt="Call" width="20" height="20">
+              </span>
+            </a>
+            <a href="tel:+233597268969" class="contact-text-link contact-link" data-contact="phone1">
+              <span class="contact-text">+233597268969</span>
+            </a>
+
+            <button class="more-toggle" aria-expanded="false" aria-label="Show other contact options">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><path d="M6 9l6 6 6-6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+          </div>
+
+          <div class="more-contacts" hidden>
+            <div class="contact-item">
+              <a href="tel:+233547652925" class="contact-icon-link" data-contact="phone2" aria-label="Call Nkodo (+233547652925)">
+                <span class="contact-icon" aria-hidden="true">
+                  <img src="images/mobile.png" alt="Call" width="20" height="20">
+                </span>
+              </a>
+              <a href="tel:+233547652925" class="contact-text-link contact-link" data-contact="phone2">
+                <span class="contact-text">+233547652925</span>
+              </a>
+
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="wrap">
+        <div class="footer-meta">
+          <nav class="footer-nav" aria-label="Footer navigation">
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#showcase">Ahenema Gallery</a>
+            <a href="#contact">Contact</a>
+          </nav>
+
+          <div class="social-links" aria-label="Social links">
+            <a href="#" class="social-link instagram" aria-label="Instagram" target="_blank" rel="noopener noreferrer">
+              <img src="images/instagram.png" alt="Instagram" width="20" height="20">
+            </a>
+            <a href="https://wa.me/233547652925" class="social-link whatsapp" aria-label="WhatsApp" target="_blank" rel="noopener noreferrer">
+              <img src="images/whatsapp.png" alt="WhatsApp" width="20" height="20">
+            </a>
+          </div>
+
+          <a href="#home" class="back-to-top" aria-label="Back to top">Back to top</a>
+        </div>
+
+        <p>&copy; Nkodo <span id="currentYear">2026</span></p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
